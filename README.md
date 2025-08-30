@@ -1,12 +1,21 @@
-# React + Vite
+# 🎬 Netflix Landing Page (Clone)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Netflix-inspired landing page** built with **Next.js**, **Vite**, and **TailwindCSS**.  
+This project focuses on replicating the **UI/UX design** of Netflix’s homepage for learning purposes.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- 🎨 Netflix-style layout & design
+- 📱 Fully responsive with TailwindCSS
+- ⚡ Powered by Next.js + Vite for fast development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+- [Next.js](https://nextjs.org/)
+- [Vite](https://vitejs.dev/)
+- [TailwindCSS](https://tailwindcss.com/)
 
-## Expanding the ESLint configuration
+## 📦 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repo:
+```bash
+git clone https://github.com/your-username/netflix-landing-page.git
+cd netflix-landing-page
